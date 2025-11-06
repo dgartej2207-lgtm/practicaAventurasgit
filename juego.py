@@ -1,0 +1,1 @@
+print('Te adentras en el bosque encantado...').
